@@ -6,6 +6,9 @@ Ops Queue is a full-stack request management application that automatically assi
 
 The application provides a dashboard to manage requests, monitor agent workloads, and track assignment results.
 
+## Screenshot
+![Ops Queue Dashboard](screenshots/screenshot.png)
+
 ## Features
 
 - View all requests and their assignment status.
