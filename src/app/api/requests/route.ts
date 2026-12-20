@@ -54,7 +54,6 @@ export async function POST(request: Request) {
 
     const { title, priority, skill, effortPoints } = body;
 
-    // Validate title
     if (
       typeof title !== "string" ||
       title.trim().length < 3 ||
@@ -66,7 +65,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate priority
     if (![1, 2, 3].includes(priority)) {
       return NextResponse.json(
         { error: "Priority must be 1, 2, or 3" },
@@ -74,7 +72,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate skill
     if (!["api", "ui", "data", "security"].includes(skill)) {
       return NextResponse.json(
         { error: "Invalid skill" },
@@ -82,7 +79,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate effort points
     if (
       !Number.isInteger(effortPoints) ||
       effortPoints < 1 ||

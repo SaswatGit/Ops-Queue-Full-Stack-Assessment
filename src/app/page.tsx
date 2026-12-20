@@ -187,7 +187,6 @@ export default function Home() {
     <main className="min-h-screen bg-slate-50 text-slate-900">
       <div className="mx-auto max-w-7xl px-5 py-8 sm:px-8">
 
-        {/* Header */}
         <header className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
             <h1 className="text-3xl font-bold tracking-tight">
@@ -222,7 +221,6 @@ export default function Home() {
           </div>
         )}
 
-        {/* Summary Cards */}
         <section className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {[
             {
@@ -255,7 +253,6 @@ export default function Home() {
           ))}
         </section>
 
-        {/* Agent Workload */}
         <section className="mb-8 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
           <div className="mb-6">
             <h2 className="text-lg font-semibold">Agent Workload</h2>
@@ -300,7 +297,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* All Requests */}
         <section className="mb-8 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <div className="border-b border-slate-200 p-6">
             <h2 className="text-lg font-semibold">All Requests</h2>
@@ -404,7 +400,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Unassigned Requests */}
         <section className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
           <div className="border-b border-slate-200 p-6">
             <h2 className="text-lg font-semibold">Unassigned Requests</h2>

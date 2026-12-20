@@ -17,13 +17,11 @@ afterEach(() => {
 
 describe("Assignment system", () => {
     it("should not assign a request when no agent has the required skill", () => {
-        // Add an API agent
         testDb.prepare(`
       INSERT INTO agents (id, name, skills, capacity)
       VALUES (?, ?, ?, ?)
     `).run("A1", "Anika", JSON.stringify(["api"]), 5);
 
-        // Add a security request
         testDb.prepare(`
       INSERT INTO requests
       (id, title, priority, skill, effortPoints, createdAt)
@@ -140,7 +138,6 @@ describe("Assignment system", () => {
     VALUES (?, ?, ?, ?, ?, ?)
   `).run("R5", "API integration", 1, "api", 2, "2026-12-20T10:00:00Z");
 
-        // First assignment run
         const firstResult = runAssignment(testDb);
 
         const firstAssignment = testDb.prepare(`
@@ -152,7 +149,6 @@ describe("Assignment system", () => {
             unassignedReason: string | null;
         };
 
-        // Second assignment run
         const secondResult = runAssignment(testDb);
 
         const secondAssignment = testDb.prepare(`
